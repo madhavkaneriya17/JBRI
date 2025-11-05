@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 Card Layout</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+        }
+
+        .grid {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(5, 1fr);
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            box-sizing: border-box;
+            border-radius: 8px;
+            height: 300px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media (max-width: 1200px) {
+            .grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 580px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .container {
+            width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+
+        @media (min-width: 576px) {
+            .container {
+                max-width: 540px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                max-width: 720px;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .container {
+                max-width: 960px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .container {
+                max-width: 1140px;
+            }
+        }
+
+        @media (min-width: 1400px) {
+            .container {
+                max-width: 1320px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>5 Card Layout</h1>
+        <div class="grid">
+            <div class="card">Card 1</div>
+            <div class="card">Card 2</div>
+            <div class="card">Card 3</div>
+            <div class="card">Card 4</div>
+            <div class="card">Card 5</div>
+        </div>
+    </div>
+
+
+
+    <div class="container">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque aut velit esse tempore perspiciatis
+            molestiae iusto suscipit numquam vel quasi eos adipisci deleniti sunt possimus dolores facere maxime
+            similique harum porro ab nobis, alias a! Id debitis quae architecto quam in consequuntur ut ipsum voluptate
+            officia beatae enim ipsam voluptates obcaecati soluta sed illum cupiditate minus commodi, facilis, omnis
+            placeat excepturi qui impedit suscipit! Corporis vitae nostrum veritatis dolorem explicabo molestiae facere
+            debitis ipsa pariatur? Eveniet ipsam quas sequi eaque ut libero distinctio, harum et quos blanditiis, sint
+            nihil voluptatum officia dicta, iste quia accusamus a omnis voluptate doloribus cum! Aliquam, illum esse.
+            Quis molestias obcaecati est nulla sequi necessitatibus! Nostrum culpa minima numquam inventore vel aut
+            debitis deleniti fugit, aperiam assumenda facilis itaque consectetur sint beatae laboriosam provident
+            nesciunt. Saepe eaque nobis rerum molestiae omnis voluptatum beatae! Obcaecati eligendi ab, dolores a nihil,
+            hic tempore atque non eos nobis fugit doloribus animi magnam voluptates vel aliquam molestiae sequi repellat
+            saepe alias, ea harum deserunt? Tempore error incidunt voluptates. Cum dicta repellat temporibus labore
+            nihil obcaecati aliquam suscipit. Earum molestias animi provident soluta praesentium. Ducimus minima,
+            accusantium placeat laboriosam nesciunt ab laborum est deleniti nostrum totam temporibus aliquid delectus
+            corrupti natus porro culpa molestias aut enim accusamus pariatur tenetur commodi ipsum praesentium saepe!
+            Nostrum unde et quaerat dolor possimus odit deleniti, autem nesciunt illum qui cum voluptas voluptatum
+            architecto sunt. Quae quo a, ut architecto labore iste cupiditate eligendi laboriosam in suscipit doloremque
+            itaque ipsa possimus dolor, amet consequuntur. Magni sed voluptate deserunt quisquam amet iste perspiciatis
+            a? Quos ipsum beatae aspernatur? Ab assumenda, rem tempora, culpa optio, placeat praesentium dolorum facilis
+            fugiat asperiores neque explicabo accusantium accusamus illo incidunt suscipit ducimus quas tenetur
+            excepturi cumque molestias dignissimos alias? Nobis in, quia, iure accusantium nulla nam optio non qui
+            commodi, voluptatem dignissimos delectus? Fuga rerum, dolor pariatur obcaecati saepe illo doloribus delectus
+            vel alias, facilis hic impedit sequi accusamus? Architecto cumque saepe illum aliquid dolor provident animi
+            obcaecati delectus ab. Ad vero natus quia voluptatum quod dicta libero voluptas ipsam id mollitia quos sequi
+            doloribus, obcaecati architecto quam, minima velit ut perspiciatis sapiente fugiat similique necessitatibus
+            ab maxime veniam? Excepturi molestiae possimus ipsum hic itaque dolor accusantium tempora ullam fugit,
+            ducimus aut laudantium illum reiciendis placeat dicta eum! Debitis, possimus? Repellendus necessitatibus
+            magni placeat pariatur aperiam ipsam dolor rem nihil, numquam sunt ipsum quasi distinctio explicabo
+            molestiae ullam perspiciatis odit eius qui voluptatum, architecto officiis. Sit qui repudiandae vel
+            blanditiis eum quasi autem expedita possimus quia necessitatibus quidem voluptatibus, nam eveniet corrupti
+            deleniti accusamus. Perferendis eveniet nesciunt doloribus at, eos culpa aliquid dolorum veniam praesentium
+            veritatis molestiae? Fuga voluptatibus facere, esse nesciunt maiores consequatur eveniet possimus, porro
+            nemo ipsa sequi beatae similique quam illum, dolor laudantium libero sit numquam eius excepturi doloremque!
+            Qui officia nihil itaque incidunt laudantium odio deleniti laborum laboriosam culpa iste dicta, tenetur
+            officiis ea. Cumque labore suscipit vel cupiditate numquam ratione illo reprehenderit ea? Obcaecati, neque
+            dolore. Voluptatibus corporis sed reiciendis dicta mollitia repellat temporibus nulla!</p>
+    </div>
+</body>
+
+</html>
